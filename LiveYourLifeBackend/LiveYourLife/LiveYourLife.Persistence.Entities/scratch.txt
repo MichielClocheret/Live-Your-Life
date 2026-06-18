@@ -1,0 +1,1 @@
+dotnet ef dbcontext scaffold "Server=cigritdev.fortiddns.com;Port=30003;Database=syntaxerrors;Uid=syntaxerrors;Pwd=syntaxerrors;" Pomelo.EntityFrameworkCore.MySql -t Lobbies -t Personas -t Teams -t CharactersPlayers -t Players -t Calculationsheet --force

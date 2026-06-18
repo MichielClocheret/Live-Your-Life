@@ -1,0 +1,27 @@
+.questionsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 kolommen */
+  gap: 2rem; /* ruimte tussen de vragen */
+  margin-top: 20px;
+}
+
+.questionCard {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.answersList {
+  display: flex;
+  flex-direction: column; /* antwoorden onder elkaar */
+  gap: 10px; /* ruimte tussen de antwoorden */
+  margin-top: 1rem;
+}
+
+.answerOption {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": 1,
+    "text": "What is a dividend",
+    "options": [
+        {"text": "The portion of a company's profits that is paid out to shareholders", "score": 5 },
+        {"text": "A guaranteed amount that you receive when you invest in shares.", "score": 0},
+        {"text": "A company's profits.", "score": 3},
+        {"text": "The amount by which a stock's share price has risen in 1 year.", "score": 1}
+    ],
+    "page": 1
+  },
+  {
+    "id": 2,
+    "text": "Which of the following statements is the most accurate if you own a bond?",
+    "options": [
+        {"text": " Fluctuations in the financial markets have no impact on the price of a bond.", "score": 0 },
+        {"text": "You lent the issuer (company, government, etc.) money and receive interest in return.", "score": 5},
+        {"text": "You will receive a fixed amount of interest", "score": 1},
+        {"text": "This is less risky than owning shares.", "score": 3}
+    ],
+    "page": 1
+  },
+  {
+    "id": 3,
+    "text": "Which of the following statements is true?",
+    "options": [
+        {"text": "With investment funds I cannot access my money at short notice.", "score": 1},
+        {"text": "Investment funds only invest in shares or bonds.", "score": 3},
+        {"text": "Investment funds can invest in different asset classes.", "score": 5},
+        {"text": "Investment funds are only accessible for larger capitals.", "score": 0}
+    ],
+    "page": 2
+  },
+  {
+    "id": 4,
+    "text": "How do you keep up to date with the financial and economic world?",
+    "options": [
+        {"text": "This doesn't interest me! ", "score": 0},
+        {"text": "I follow the news online and/or read the newspaper. I also find the financial and economic topics interesting.",
+        "score": 1},
+        {"text": " I am extremely interested in this, so I go in search of the latest information and regularly attend training courses and webinars.",
+        "score": 3},
+        {"text": "I am pursuing a job in the financial sector, so I follow everything closely on a daily basis", "score": 5}
+    ],
+    "page": 2
+  },
+  {
+    "id": 5,
+    "text": "What is your investment term?",
+    "options": [
+        {"text": "Maximum 1 year", "score": 0},
+        {"text": "1–5 years", "score": 1},
+        {"text": "5–10 years", "score": 3},
+        {"text": "Longer than 10 years", "score": 5}
+    ],
+    "page": 3
+  },
+  {
+    "id": 6,
+    "text": "Which statement suits you best?",
+    "options": [
+        {"text": "I absolutely do not want to lose capital, even at the expense of potential returns. ",
+         "score": 0},
+        {"text": "I am willing to take a limited risk to increase the return on my investments. The majority of my investment portfolio consists of safe investments.",
+         "score": 1},
+        {"text": "I find it very important to achieve a return on my investments and am willing to take a well considered risk. ",
+         "score": 3},
+        {"text": " I want the maximum return and am willing to run the risk that I could also incur big losses",
+         "score": 5}
+    ],
+    "page": 3
+  },  
+  {
+    "id": 7,
+    "text": "What would you do if your investment portfolio suddenly dropped 10% in value?",
+    "options": [
+        {"text": "I wouldn't be able to sleep and would decide never to invest again.", "score": 0},
+        {"text": "I would sell some of my investments to limit the losses", "score": 1},
+        {"text": "I wouldn't do anything, but I would keep a close eye on it all.", "score": 3},
+        {"text": "This is an opportunity, so I would immediately buy more shares", "score": 5}
+    ],
+    "page": 4
+  },
+  {
+    "id": 8,
+    "text": "What is your main investment objective?",
+    "options": [
+        {"text": "Savings that are safe and available at any time", "score": 0},
+        {"text": "Provide a regular additional income", "score": 1},
+        {"text": "Boost my investments to finance a major purchase.", "score": 3},
+        {"text": "Make capital profitable in the long term.", "score": 5}
+    ],
+    "page": 4
+  },
+  {
+    "id": 9,
+    "text": "Which scenario would you find acceptable after a year of investing €1,000?",
+    "options": [
+        {"text": "€880 in a bad year and €1,135 in a good year ", "score": 0},
+        {"text": "€855 in a bad year and €1,210 in a good year", "score": 1},
+        {"text": "€815 in a bad year and €1,285 in a good year ", "score": 3},
+        {"text": "€785 in a bad year and €1,370 in a good year", "score": 5}
+    ],
+    "page": 5
+  },
+  {
+    "id": 10,
+    "text": "Let's say you invest €10,000. What final amount would be acceptable for you after 10 years? ",
+    "options": [
+        {"text": "Between €10,000 and €11,000", "score": 0},
+        {"text": "Between €9,000 and €13,500", "score": 1},
+        {"text": "Between €6,500 and €18,000", "score": 3},
+        {"text": "Between €3,500 and €30,000 ", "score": 5}
+    ],
+    "page": 5
+  }
+]

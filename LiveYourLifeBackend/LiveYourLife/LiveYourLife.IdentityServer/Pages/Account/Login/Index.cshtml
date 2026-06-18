@@ -1,0 +1,51 @@
+@page
+@model LiveYourLife.IdentityServer.Pages.Login.Index
+
+<div class="lyl-login-page">
+
+    <partial name="_ValidationSummary" />
+
+    @if (Model.View.EnableLocalLogin)
+    {
+        <div class="lyl-card">
+            <div class="lyl-card-bar">
+                <h2>Sign In</h2>
+            </div>
+
+            <div class="lyl-card-body">
+                <form asp-page="/Account/Login/Index">
+                    <input type="hidden" asp-for="Input.ReturnUrl" />
+
+                    <div class="lyl-form-group">
+                        <input class="lyl-input" placeholder="Username" asp-for="Input.Username" autofocus>
+                    </div>
+
+                    <div class="lyl-form-group">
+                        <input type="password" class="lyl-input" placeholder="Password" asp-for="Input.Password" autocomplete="off">
+                    </div>
+
+                    @if (Model.View.AllowRememberLogin)
+                    {
+                        <div class="lyl-form-group lyl-remember">
+                            <input type="checkbox" asp-for="Input.RememberLogin" id="rememberLogin">
+                            <label for="rememberLogin">Remember me</label>
+                        </div>
+                    }
+
+                    <div class="lyl-form-actions">
+                        <button class="lyl-btn lyl-btn-primary" name="Input.Button" value="login">Sign In</button>
+                        <button class="lyl-btn lyl-btn-outline" name="Input.Button" value="cancel">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    }
+
+    @if (!Model.View.EnableLocalLogin && !Model.View.VisibleExternalProviders.Any())
+    {
+        <div class="lyl-alert">
+            <strong>Invalid login request</strong> — No login schemes are configured for this request.
+        </div>
+    }
+
+</div>

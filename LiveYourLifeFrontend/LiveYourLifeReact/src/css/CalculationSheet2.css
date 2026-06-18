@@ -1,0 +1,380 @@
+/* CalculationSheet2.css
+   Layout/style geïnspireerd op CalculationSheet3.css (jouw snippet),
+   maar afgestemd op Gamefase 2 (met "Budget balance after 1 month" row, subtotal/factor, totals).
+*/
+
+/* --- Header --- */
+.CalcSheetTop{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 70px;
+  margin-bottom: 12px;
+}
+
+.CalcSheet{
+  background: #79B9B0;
+  padding: 10px 22px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 0;
+  color: #fff;
+}
+
+/* --- Budget section wrapper --- */
+.Budget{
+  width: 90%;
+  margin: 0 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* --- Budget balance per month (zelfde als fase 3) --- */
+.calculation-Balance-Month{
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.balanceRow{
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.balanceLabel{
+  background: #FEC700;
+  padding: 10px 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.balanceRight{
+  background: #F9EED4;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+}
+
+.balanceEq{
+  font-weight: 900;
+  color: rgba(0,0,0,0.70);
+}
+
+.balanceInputGroup{
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+}
+
+.balanceInput{
+  border: none;
+  outline: none;
+  background: transparent;
+  width: auto;
+  min-width: 3ch;
+  field-sizing: content;
+  font-weight: 800;
+  color: rgba(0,0,0,0.45);
+}
+
+.balanceInput::placeholder{
+  color: rgba(0,0,0,0.35);
+}
+
+.balanceIndicator{
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: #79B9B0;
+}
+
+/* --- Career Phase (onderste blok) --- */
+.careerPhase{
+  width: 90%;
+  margin: 30px 5% 0 5%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* spacing tussen secties */
+.careerPhase .section{
+  margin-top: 18px;
+}
+
+/* grotere “breathing room” */
+.careerPhase .sectionBig{
+  margin-top: 36px;
+}
+
+/* extra ruimte vóór totals */
+.careerPhase .sectionTotal{
+  margin-top: 44px;
+}
+
+/* laatste total */
+.careerPhase .sectionEnd{
+  margin-top: 52px;
+  margin-bottom: 50px;
+}
+
+/* Overrule standaard margins van g2 boxes indien je component daar widths/margins zet */
+.careerPhase .csBoxContainer.g2Wide,
+.careerPhase .csBoxContainer.g2Short{
+  width: 100%;
+  margin: 0;
+}
+
+.bbAfterRow{
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.bbAfterLabel{
+  background: #E46A5E;
+  color: #000;
+  padding: 10px 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1.05;
+  flex: 0 0 210px;     /* breedte linker blok zoals screenshot */
+  max-width: 210px;
+  display: flex;
+  align-items: center;
+}
+
+.bbAfterRight{
+  background: #F5DDD8;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+}
+
+.bbAfterTriangle{
+  color: #E46A5E;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+.bbAfterOp{
+  font-weight: 900;
+  color: rgba(0,0,0,0.55);
+}
+
+.bbAfterInputGroup{
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+}
+
+.bbAfterInput{
+  border: none;
+  outline: none;
+  background: transparent;
+  width: auto;
+  min-width: 3ch;
+  field-sizing: content;
+  font-weight: 800;
+  color: rgba(0,0,0,0.45);
+}
+
+.bbAfterMonths{
+  min-width: 2ch;
+}
+
+.bbAfterLabeledGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.bbAfterInputLabel {
+  font-size: 10px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.bbAfterInput::placeholder{
+  color: rgba(0,0,0,0.35);
+}
+
+
+/* --- Phase 1 “grid” zoals op je screenshot: 2 kolommen, en One-time links onder --- */
+.phase1Grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* zet ONE-TIME PURCHASE COSTS onder links (zoals screenshot) */
+.phase1Grid > :nth-child(3){
+  grid-column: 1 / 2;
+}
+
+/* --- Custom row: BUDGET BALANCE AFTER 1 MONTH (triangle x months = ...) --- */
+.phase1CalcRow{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* label links in de InfoBox inhoud */
+.phase1Label{
+  font-weight: 900;
+  text-transform: uppercase;
+  color: rgba(0,0,0,0.80);
+}
+
+/* de formule rij */
+.phase1Expr{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.phase1Mul,
+.phase1Eq{
+  font-weight: 900;
+  color: rgba(0,0,0,0.65);
+}
+
+/* inputs in de formule */
+.phase1Input{
+  border: none;
+  outline: none;
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+  width: 90px;
+  font-weight: 800;
+  color: rgba(0,0,0,0.45);
+}
+
+.phase1Input::placeholder{
+  color: rgba(0,0,0,0.35);
+}
+
+/* --- symbolen: info + rood bolletje (zelfde idee als fase 3) --- */
+.withInfo{ position: relative; }
+.withInfo::before{
+  content: "i";
+  position: absolute;
+  left: -10px;
+  top: 12px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #FEC700;
+  color: #000;
+  font-weight: 900;
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+}
+
+/* rood bolletje bij TOTAL CAREER PHASE 1 (zoals jouw fase3) */
+.withRedDot .csBox-text{
+  position: relative;
+}
+.withRedDot .csBox-text::before{
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #E46A5E;
+  margin-right: 10px;
+}
+
+/* --- Responsiveness --- */
+@media (max-width: 980px){
+  .CalcSheetTop{
+    margin: 30px 5%;
+  }
+
+  .phase1Grid{
+    grid-template-columns: 1fr;
+  }
+
+  .phase1Grid > :nth-child(3){
+    grid-column: auto;
+  }
+
+  .balanceRow{
+    width: 100%;
+  }
+
+  .balanceLabel{
+    flex: 1;
+  }
+}
+
+/* Total Career Phase 1 — zelfde stijl als Gamefase2 totaalbox */
+.cs2TotalWrap{
+  display: flex;
+  justify-content: center;
+}
+
+.cs2TotalRow{
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cs2TotalLabel{
+  background: #E46A5E;
+  color: #000;
+  padding: 10px 18px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.cs2TotalRight{
+  background: #F5DDD8;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+}
+
+.cs2TotalEq{
+  font-weight: 900;
+  color: rgba(0,0,0,0.65);
+}
+
+.cs2TotalValue{
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+  font-weight: 900;
+  min-width: 110px;
+  text-align: center;
+  color: rgba(0,0,0,0.70);
+}
+
+.cs2TotalDot{
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #E46A5E;
+}

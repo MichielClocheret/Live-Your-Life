@@ -1,0 +1,31 @@
+.dtWrap{
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.dt{
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px; /* zodat het niet crasht op smalle schermen */
+}
+
+.dt thead th{
+  background: #FEC700;
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.dt tbody td{
+  background: #F9EED4;
+  padding: 10px 12px;
+  border-top: 2px solid rgba(0,0,0,0.08);
+  font-size: 12px;
+}
+
+.dt tbody tr:first-child td{
+  border-top: none;
+}

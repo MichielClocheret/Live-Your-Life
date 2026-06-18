@@ -1,0 +1,54 @@
+# Build artifacts
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/*.exe
+**/*.dll
+**/*.pdb
+
+# VS-generated files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# App settings with credentials — never commit real secrets
+appsettings.json
+appsettings.*.json
+secrets.json
+
+# IdentityServer auto-generated signing keys (contain private key material)
+**/keys/
+
+# Test results
+TestResults/
+*.coverage
+*.coveragejson
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Rider/JetBrains (if used)
+.idea/
+*.DotSettings.user
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Local database files (optional)
+*.db
+*.mdf
+*.ldf
+
+
+

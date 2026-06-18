@@ -1,0 +1,48 @@
+.infoWrap{
+  position: relative;
+}
+
+.infoBtn{
+  position: absolute;
+  left: -13px;
+  top: -13px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.infoBtn img{
+  width: 26px;
+  height: 26px;
+  display: block;
+}
+
+/* modal overlay */
+.infoOverlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: grid;
+  place-items: center;
+  z-index: 999;
+}
+
+.infoModal{
+  width: min(520px, 92vw);
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.infoClose{
+  margin-top: 14px;
+  border: none;
+  background: #FEC700;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+}

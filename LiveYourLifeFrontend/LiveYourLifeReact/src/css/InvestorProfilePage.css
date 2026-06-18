@@ -1,0 +1,72 @@
+.frameContainer{
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.quizButtons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.frameInvestorProfile {
+  background: #F6C31C;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  height: auto; /* laat content bepalen */
+  box-sizing: border-box;
+  width:100%;
+}
+.titelblok{
+font-size: 50px;
+margin-top: 10px;
+margin-bottom: 10px;
+}
+
+.frameContainer p {
+    font-size: 15px;
+    margin-bottom: 0px;
+}
+
+.ipSubmittedWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.ipSubmittedScore {
+  font-size: 64px;
+  font-weight: 900;
+  color: #101828;
+}
+
+.ipSubmittedLabel {
+  font-size: 28px;
+  font-weight: 700;
+  background: #FEC700;
+  padding: 8px 28px;
+  border-radius: 30px;
+  color: #101828;
+}
+
+.ipSubmittedDesc {
+  font-size: 16px;
+  color: #6b7280;
+  max-width: 420px;
+}
+
+.ipSubmittedWait {
+  font-size: 18px;
+  font-weight: 600;
+  color: #79B9B0;
+  margin-top: 12px;
+}
+
+

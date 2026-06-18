@@ -1,0 +1,8 @@
+#LobbyInfoBox {
+    background-color: white;
+    color: black;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 2px solid black;     
+    display: inline-block; 
+}

@@ -1,0 +1,38 @@
+#loginbox {
+  width: 320px;
+  padding: 24px;
+  border: 3px solid #101828;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin: 40px auto;
+  text-align: center;
+}
+
+#loginbox input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border-radius: 15px;
+  border: 2px solid #000000;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#loginbox p {
+  font-size: 14px;
+}
+
+.yellow-bar {
+  z-index: -100;
+  background-color: #FEC700;
+  padding: 16px 0;
+  margin: -24.2px -24.2px 24.2px -24.2px;
+  border-radius: 13px 13px 0 0;
+}
+
+.yellow-bar h2 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 22px;
+  font-weight: 500;
+}

@@ -1,0 +1,180 @@
+{
+	"info": {
+		"_postman_id": "794750fd-8aaf-4710-b013-18945541ee83",
+		"name": "LiveYourLife",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48855022",
+		"_collection_link": "https://complexysven-2058860.postman.co/workspace/sven-Snoeck's-Workspace~36f50789-f6b6-4ed4-8a51-baadd6179d4f/collection/48855022-794750fd-8aaf-4710-b013-18945541ee83?action=share&source=collection_link&creator=48855022"
+	},
+	"item": [
+		{
+			"name": "Admin",
+			"item": [
+				{
+					"name": "CreateAdmin",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY3MkNBRjA3NUE4MTUyQzlFN0NCRjMwMTIwQTQ5NzlCIiwidHlwIjoiYXQrand0In0.eyJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo1MDAxIiwibmJmIjoxNzYyNzk3ODYxLCJpYXQiOjE3NjI3OTc4NjEsImV4cCI6MTc2MjgwMTQ2MSwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NTAwMS9yZXNvdXJjZXMiLCJzY29wZSI6WyJMaXZlWW91ckxpZmUuQXBpIl0sImFtciI6WyJwd2QiXSwiY2xpZW50X2lkIjoicG9zdG1hbi1jbGllbnQiLCJzdWIiOiIxIiwiYXV0aF90aW1lIjoxNzYyNzk3ODYxLCJpZHAiOiJsb2NhbCIsIm5hbWUiOiJBZG1pbiBVc2VyIiwicm9sZSI6IlN1cGVyQWRtaW4iLCJqdGkiOiI0MzVCNDY1RTREOUQ3NUI0NkVFQzJGMzA1RDJCRkM0NSJ9.pGCG8uE2_C513H1FpBBDgjp5vI7a0wGXRZ2AEjB9PNw656r6aZXerUdb4DBOb-nCY-PWbecYygtdOhcRM5hm0cCfyqam1VqA0K-eHcQJYRIEklDDdai8-MubFR8u-z6REbwc0zEI_y7GB1nE92zoOV_FXThLwnM7PNzaVroGIPOBIOVE6YiD6-1A26QgyZfkjXuSV-0WJybuKSyvntNRhsz4o0s0n2lJHlgwHZ3jne-B3HnqIPCVr9r8Sh9Bqouh5T8s7A1_nL5U5D0FsqpFVRdyRjk13buhwDRNAx4RdHXIS4KUXBpMdeJ9RwUdYSBeHb7dkOy15pOu2_W8MQ5a3g",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Email\" : \"Sven@email.com\",\r\n    \"Password\" : \"123\",\r\n    \"School\" : \"HOGENT\",\r\n    \"Age\": 18\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5134/api/admins",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5134",
+							"path": [
+								"api",
+								"admins"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LoginSuperAdmin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "grant_type",
+									"value": "password",
+									"type": "text"
+								},
+								{
+									"key": "username",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "password",
+									"type": "text"
+								},
+								{
+									"key": "client_id",
+									"value": "postman-client",
+									"type": "text"
+								},
+								{
+									"key": "client_secret",
+									"value": "postman-secret",
+									"type": "text"
+								},
+								{
+									"key": "scope",
+									"value": "LiveYourLife.Api",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://localhost:5001/connect/token",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "5001",
+							"path": [
+								"connect",
+								"token"
+							],
+							"query": [
+								{
+									"key": "grant_type",
+									"value": "password",
+									"disabled": true
+								},
+								{
+									"key": "username",
+									"value": "admin",
+									"disabled": true
+								},
+								{
+									"key": "password",
+									"value": "password",
+									"disabled": true
+								},
+								{
+									"key": "client_id",
+									"value": "postman-client",
+									"disabled": true
+								},
+								{
+									"key": "client_secret",
+									"value": "postman-secret",
+									"disabled": true
+								},
+								{
+									"key": "scope",
+									"value": "LiveYourLife.Api",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY3MkNBRjA3NUE4MTUyQzlFN0NCRjMwMTIwQTQ5NzlCIiwidHlwIjoiYXQrand0In0.eyJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo1MDAxIiwibmJmIjoxNzYyNzk3ODYxLCJpYXQiOjE3NjI3OTc4NjEsImV4cCI6MTc2MjgwMTQ2MSwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NTAwMS9yZXNvdXJjZXMiLCJzY29wZSI6WyJMaXZlWW91ckxpZmUuQXBpIl0sImFtciI6WyJwd2QiXSwiY2xpZW50X2lkIjoicG9zdG1hbi1jbGllbnQiLCJzdWIiOiIxIiwiYXV0aF90aW1lIjoxNzYyNzk3ODYxLCJpZHAiOiJsb2NhbCIsIm5hbWUiOiJBZG1pbiBVc2VyIiwicm9sZSI6IlN1cGVyQWRtaW4iLCJqdGkiOiI0MzVCNDY1RTREOUQ3NUI0NkVFQzJGMzA1RDJCRkM0NSJ9.pGCG8uE2_C513H1FpBBDgjp5vI7a0wGXRZ2AEjB9PNw656r6aZXerUdb4DBOb-nCY-PWbecYygtdOhcRM5hm0cCfyqam1VqA0K-eHcQJYRIEklDDdai8-MubFR8u-z6REbwc0zEI_y7GB1nE92zoOV_FXThLwnM7PNzaVroGIPOBIOVE6YiD6-1A26QgyZfkjXuSV-0WJybuKSyvntNRhsz4o0s0n2lJHlgwHZ3jne-B3HnqIPCVr9r8Sh9Bqouh5T8s7A1_nL5U5D0FsqpFVRdyRjk13buhwDRNAx4RdHXIS4KUXBpMdeJ9RwUdYSBeHb7dkOy15pOu2_W8MQ5a3g",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Email\" : \"Sven@email.com\",\r\n    \"Password\" : \"123\",\r\n    \"School\" : \"HOGENT\",\r\n    \"Age\": 18\r\n}\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:5134/api/admins/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5134",
+							"path": [
+								"api",
+								"admins",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

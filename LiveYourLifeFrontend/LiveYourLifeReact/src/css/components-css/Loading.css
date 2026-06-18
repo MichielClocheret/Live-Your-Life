@@ -1,0 +1,39 @@
+/* Loading.css */
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.loading-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem; /* 16px */
+}
+
+.loading-spinner {
+  width: 3rem;           /* 48px */
+  height: 3rem;          /* 48px */
+  border-width: 4px;
+  border-style: solid;
+  border-color: #d1d5db; /* Tailwind gray-300 */
+  border-top-color: #3b82f6; /* Tailwind blue-500 */
+  border-radius: 9999px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  font-size: 1.5rem; /* 24px */
+  font-weight: 600;
+  color: black;    /* Tailwind blue-100 */
+  text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+  letter-spacing: 0.05em;
+}

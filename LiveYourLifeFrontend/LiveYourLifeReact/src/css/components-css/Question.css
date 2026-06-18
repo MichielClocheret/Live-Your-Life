@@ -1,0 +1,61 @@
+/* container met alle vragen op de pagina */
+.questionsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* elke vraag is een "kaartje" */
+.questionCard {
+  flex: 1 1 calc(50% - 20px); /* twee kolommen */
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+/* vraagtekst */
+.questionText {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* lijst met antwoordopties */
+.answersList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* antwoordopties (radiobutton-stijl) */
+.answerOption {
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #fff;
+  transition: 0.2s ease;
+  font-size: 14px;
+}
+
+.answerOption:hover {
+  border-color: #f6c31c;
+  background: #fff7cf;
+}
+
+/* geselecteerde optie */
+.answerOption.selected {
+  border-color: #f6c31c;
+  background: #ffeaa7;
+  font-weight: bold;
+}
+
+/* mobiel: terug naar 1 kolom */
+@media (max-width: 700px) {
+  .questionCard {
+    flex: 1 1 100%;
+  }
+}

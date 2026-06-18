@@ -1,0 +1,58 @@
+.manual-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+.manual-pdf-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.manual-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.manual-button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #FEC700;
+    color: #222;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(254, 199, 0, 0.15);
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+    outline: none;
+    letter-spacing: 0.03em;
+}
+
+.manual-button:enabled {
+    cursor: pointer;
+    background: #FEC700;
+}
+
+.manual-button:enabled:hover,
+.manual-button:enabled:focus {
+    background: #ffd84d;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px rgba(254, 199, 0, 0.25);
+}
+
+.manual-button:disabled {
+    background: #f5e6b2;
+    color: #b3a76b;
+    cursor: not-allowed;
+    box-shadow: none;
+    opacity: 0.7;
+}

@@ -1,0 +1,35 @@
+.acc{
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.accHeader{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #F9EED4;
+  border: none;
+  cursor: pointer;
+
+  padding: 16px 18px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.accChevron{
+  font-size: 18px;
+  transform: rotate(0deg);
+  transition: transform 0.15s ease-in-out;
+}
+
+.acc.open .accChevron{
+  transform: rotate(180deg);
+}
+
+.accBody{
+  background: #F9EED4;
+  padding: 14px 18px 18px 18px;
+}

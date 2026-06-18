@@ -1,0 +1,465 @@
+.calculation-Balance-Month{
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.balanceRow{
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.balanceLabel{
+  background: #FEC700;
+  padding: 10px 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.balanceRight{
+  background: #F9EED4;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+}
+
+.balanceEq{
+  font-weight: 900;
+  color: rgba(0,0,0,0.70);
+}
+
+.balanceInputGroup{
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+}
+
+.balanceInput{
+  border: none;
+  outline: none;
+  background: transparent;
+  width: auto;
+  min-width: 3ch;
+  field-sizing: content;
+  font-weight: 800;
+  color: rgba(0,0,0,0.45);
+}
+
+.balanceIndicator{
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: #79B9B0; /* dat groen/blauw blokje */
+}
+
+
+/* --- G3 / Career Phase layout --- */
+.careerPhase{
+  width: 90%;
+  margin: 30px 5% 0 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Overrule de standaard g3Short/g3Wide margins (want die 42%/5% breekt grids) */
+.careerPhase .csBoxContainer.g3Wide,
+.careerPhase .csBoxContainer.g3Short{
+  width: 100%;
+  margin: 0;
+}
+
+/* 2 kolommen blok (support/one-time links, total2/subtotal rechts) */
+.phase2Grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.phase2Grid .col{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 3 accounts naast elkaar */
+.accountsRow{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.accountBox {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.accountBoxCurrent {
+  background: #DCEAE8;
+}
+
+.accountTitle {
+  font-size: 10px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.accountValue {
+  font-size: 20px;
+  font-weight: 800;
+  color: #101828;
+}
+
+.accountSubtitle {
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+.accountStepper {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stepperBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #79B9B0;
+  background: transparent;
+  color: #79B9B0;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.stepperBtn:hover:not(:disabled) {
+  background: #79B9B0;
+  color: #fff;
+}
+
+.stepperBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Impact cards grid: budgetBalanceCalc linksboven, eerste impact rechtsboven, rest onder */
+.impactGrid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.eventCardsRow{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.returnsGrid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+/* --- Symbolen: info, star, red dot --- */
+.withInfo{ position: relative; }
+.withInfo::before{
+  content: "i";
+  position: absolute;
+  left: -10px;
+  top: 12px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #FEC700;
+  color: #000;
+  font-weight: 900;
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+}
+
+/* ster rechts */
+.withStarRight{ position: relative; }
+.withStarRight::after{
+  content: "★";
+  position: absolute;
+  right: 10px;
+  top: 14px;
+  color: #79B9B0;
+  font-size: 18px;
+}
+
+/* ster links bij TOTAL 3 */
+.withStarLeft{ position: relative; }
+.withStarLeft::before{
+  content: "★";
+  position: absolute;
+  left: 230px; /* net in het rechter gedeelte */
+  top: 14px;
+  color: #79B9B0;
+  font-size: 18px;
+  z-index: 2;
+}
+
+/* rood bolletje bij TOTAL CAREER PHASE 1 (links in het rechter vak) */
+.withRedDot .csBox-text{
+  position: relative;
+}
+.withRedDot .csBox-text::before{
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #E46A5E;
+  margin-right: 10px;
+}
+
+/* labeled input column (label boven waarde) */
+.bbLabeledGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+}
+
+.bbLabeledGroup .bbInputGroup {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.bbLabeledGroup .bbInput {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.bbLabel {
+  font-size: 10px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* rode stip in de bbText rij (TOTAL 2 berekening) */
+.bbRedDot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #E46A5E;
+  margin-right: 8px;
+  flex-shrink: 0;
+  align-self: center;
+}
+
+/* Smaller factor input (for the division factor like 2.3) */
+.bbInputNarrow{
+  width: 38px;
+}
+
+/* Subtotal 3: zelfde breedte als andere bbOption labels */
+.subtotal3Calc .bbOption{
+  flex: 0 0 240px;
+  max-width: 240px;
+}
+
+/* --- Custom row: BUDGET BALANCE CAREER PHASE 2 --- */
+.budgetBalanceCalc{
+  display: flex;
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.bbOption{
+  background: #79B9B0;
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+  flex: 0 0 240px;
+  max-width: 240px;
+}
+
+.bbText{
+  background: #DCEAE8;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.bbSign{
+  font-weight: 900;
+  color: rgba(0,0,0,0.65);
+}
+
+.bbSquare{
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: #79B9B0;
+}
+
+.bbMul{
+  font-weight: 800;
+  color: rgba(0,0,0,0.55);
+}
+
+.bbInputGroup{
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+}
+
+.bbInput{
+  border: none;
+  outline: none;
+  background: transparent;
+  width: auto;
+  min-width: 3ch;
+  field-sizing: content;
+  font-weight: 800;
+  color: rgba(0,0,0,0.45);
+}
+.bbInput::placeholder{
+  color: rgba(0,0,0,0.35);
+}
+
+.careerPhase{
+  width: 90%;
+  margin: 30px 5% 0 5%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* standaard spacing tussen secties */
+.careerPhase .section{
+  margin-top: 18px;
+}
+
+.total3Row{
+  position: relative;
+  overflow: visible; /* ster mag buiten de box */
+}
+
+/* ster: standaard naast de input (rechts gedeelte van de box) */
+.total3Star{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #79B9B0;
+  font-size: 18px;
+  line-height: 1;
+  pointer-events: none;
+  left: 320px;
+}
+
+/* grotere “breathing room” voor belangrijke overgangen */
+.careerPhase .sectionBig{
+  margin-top: 36px;
+}
+
+/* extra ruimte vóór totals (zoals in jouw voorbeeld) */
+.careerPhase .sectionTotal{
+  margin-top: 44px;
+  overflow-x: auto;
+}
+
+.careerPhase .sectionTotal .budgetBalanceCalc{
+  min-width: min(980px, 100%);
+  width: max-content;
+  margin: 0 auto;
+}
+
+
+.careerPhase .sectionTotal .bbText{
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* laatste total nog iets meer */
+.careerPhase .sectionEnd{
+  margin-top: 52px;
+  margin-bottom: 50px;
+}
+
+.total5Result {
+  margin-top: 8px;
+}
+
+.CalcSheetTop{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+  margin: 70px;
+}
+
+.CalcSheet {
+  background: #79B9B0;
+  padding: 10px 22px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 0;
+  color: #fff;
+}
+
+
+.careerPhase .sectionNoTop{
+  margin-top: 0;
+}
+
+.total3BranchLines{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  height: 30px;
+}
+
+.total3BranchLine{
+  display: flex;
+  justify-content: center;
+}
+
+.total3BranchLine::before{
+  content: "";
+  width: 2px;
+  height: 100%;
+  background: #79B9B0;
+}
+
+.underline{
+  margin-top: 50px;
+  border-radius: 999px;
+  border-bottom: #101828 solid 3px;
+  width: 100%;
+}

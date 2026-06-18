@@ -1,0 +1,14 @@
+.circle {
+  height: 37px;
+  width: 37px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: solid 2px #FFFFFF;
+}
+
+.circle img {
+  width: 50%;
+  height: auto;
+}

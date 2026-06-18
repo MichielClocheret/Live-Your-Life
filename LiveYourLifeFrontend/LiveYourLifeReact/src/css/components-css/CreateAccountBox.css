@@ -1,0 +1,63 @@
+.account-box {
+  width: 360px;
+  border: 3px solid #101828;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.account-box-bar {
+  background-color: #FEC700;
+  padding: 20px 24px;
+  border-bottom: 3px solid #101828;
+}
+
+.account-box-bar h2 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #101828;
+  margin: 0;
+}
+
+.account-box-form {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.account-name-row {
+  display: flex;
+  gap: 10px;
+}
+
+.account-name-row input {
+  flex: 1;
+}
+
+.account-box-form input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #101828;
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.account-box-form input:focus {
+  border-color: #FEC700;
+}
+
+.account-box-form p {
+  font-size: 14px;
+  text-align: center;
+  color: #364153;
+}
+
+.account-box-form a {
+  color: #101828;
+  font-weight: 600;
+}

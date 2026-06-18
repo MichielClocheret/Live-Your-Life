@@ -1,0 +1,451 @@
+.gf3Page{
+  width: 90%;
+  margin: 30px auto 60px auto;
+}
+
+.gf3Top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.gf3Title{
+  background: #79B9B0;
+  padding: 10px 22px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 0;
+}
+
+.gf3Subtitle{
+  text-align: center;
+  margin: 14px 0 26px 0;
+  line-height: 1.4;
+}
+
+.gf3Card{
+  background: #F9EED4;
+  border-radius: 10px;
+  padding: 18px 20px;
+  font-weight: 700;
+}
+
+.gf3Wrap{
+  width: 90%;
+  margin: 30px auto 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gf3Spacer{
+  height: 14px; /* extra breathing room tussen secties */
+}
+
+.gf3Title{
+  margin-bottom: 10px;
+}
+
+.gf3Wrap{
+  width: 90%;
+  margin: 30px auto 60px auto;
+}
+
+.gf3Top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.gf3Title{
+  background: #79B9B0;
+  padding: 10px 22px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 0;
+  color: #fff;
+}
+
+.gf3Subtitle{
+  text-align: center;
+  margin: 14px 0 26px 0;
+  line-height: 1.4;
+}
+
+.gf3Card{
+  background: #F9EED4;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+
+.gf3CardRow{
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.gf3CardText{
+  font-weight: 900;
+  text-transform: uppercase;
+  max-width: 70%;
+}
+
+.gf3CardRight{
+  text-align: right;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gfCardItem{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gfCardItemLabel{
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.55;
+}
+
+.gfCardItemValue{
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 1.2em;
+}
+
+.gf3Dice{
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.gf3InfoRow{
+  background: #F9EED4;
+  border-radius: 10px;
+  padding: 16px 18px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.gf3Spacer{
+  height: 14px;
+}
+
+.gf3InsuranceBlock{
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.gf3InsurancePickGrid{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gf3InsRow{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.gf3InsLabel{
+  font-weight: 900;
+  text-transform: uppercase;
+  min-width: 260px;
+}
+
+.gf3InsBtns{
+  display: flex;
+  gap: 12px;
+}
+
+.gf3InsBtn{
+  background: #FEC700;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 900;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.gf3InsBtn.isActive{
+  border-color: #1a1a1a;
+}
+
+.gf3CapacityWarning{
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #664d03;
+  margin-bottom: 8px;
+}
+
+.gf3InfoButton{
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #101828;
+  background: #fff;
+  color: #101828;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.gf3EventPanel{
+  background: #F9EED4;
+  border-radius: 10px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.gf3EventEyebrow{
+  margin: 0 0 4px 0;
+  color: #60706d;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.gf3EventTitle{
+  margin: 0;
+  color: #101828;
+  font-size: 22px;
+}
+
+.gf3EventDrawBtn{
+  background: #FEC700;
+  border: 2px solid #101828;
+  border-radius: 10px;
+  padding: 12px 18px;
+  color: #101828;
+  font-weight: 900;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gf3EventDrawBtn:disabled{
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.gf3EventError{
+  margin: 0;
+  border-radius: 8px;
+  background: #fde7e7;
+  color: #8a1f1f;
+  padding: 10px 14px;
+  font-weight: 700;
+}
+
+.gf3EventResults{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.gf3EventCard{
+  background: #fff;
+  border: 2px solid #79B9B0;
+  border-radius: 10px;
+  padding: 16px;
+  min-height: 220px;
+}
+
+.gf3EventCardTop{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.gf3EventNumber,
+.gf3EventImpact{
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.gf3EventImpact{
+  color: #1f6d63;
+}
+
+.gf3EventCard h3{
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.gf3EventCard p{
+  margin: 0 0 8px 0;
+  line-height: 1.35;
+}
+
+.gf3EventPlayer,
+.gf3EventOutcome,
+.gf3EventRolls{
+  font-weight: 800;
+}
+
+.gf3ModalBackdrop{
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(16, 24, 40, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.gf3Modal{
+  width: min(920px, 100%);
+  max-height: 85vh;
+  overflow: auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.gf3ModalHeader{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.gf3ModalHeader h2{
+  margin: 0;
+}
+
+.gf3ModalClose{
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #101828;
+  background: #fff;
+  font-size: 18px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.gf3InfoList{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.gf3OverlayResults{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.gf3OverlayResultCard{
+  border: 2px solid #79B9B0;
+  border-radius: 8px;
+  padding: 14px;
+  background: #f8fcfb;
+}
+
+.gf3OverlayResultCard h3{
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.gf3OverlayResultCard p{
+  margin: 0 0 10px 0;
+  line-height: 1.35;
+}
+
+.gf3ResultRows{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gf3ResultRows div{
+  border-top: 1px solid #d8e4e2;
+  padding-top: 8px;
+}
+
+.gf3ResultRows span{
+  display: block;
+  color: #60706d;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.gf3ResultRows strong{
+  color: #101828;
+  font-size: 14px;
+}
+
+.gf3PossibleTitle{
+  margin: 4px 0 12px 0;
+  font-size: 18px;
+}
+
+.gf3InfoCard{
+  border: 1px solid #d8e4e2;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.gf3InfoCard h3{
+  margin: 0 0 6px 0;
+  font-size: 16px;
+}
+
+.gf3InfoCard p{
+  margin: 0 0 10px 0;
+  line-height: 1.35;
+}
+
+.gf3InfoCard ul{
+  margin: 0;
+  padding-left: 18px;
+}
+
+.gf3InfoCard li{
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+@media (max-width: 860px){
+  .gf3EventPanel{
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gf3EventResults,
+  .gf3OverlayResults,
+  .gf3InfoList{
+    grid-template-columns: 1fr;
+  }
+}
+

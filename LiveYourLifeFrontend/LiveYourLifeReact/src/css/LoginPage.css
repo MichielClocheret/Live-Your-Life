@@ -1,0 +1,60 @@
+.login-as-container{
+  display: flex;
+  margin-left: 5%;
+  margin-right: 5%;
+  align-items: center;
+}
+
+.hero-Left img{
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.loginboxcontainer{
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 1024px) {
+
+  .login-as-container {
+    gap: 3rem;
+    min-height: 50vh;
+  }
+
+  .hero-Left img {
+    max-width: 360px;
+  }
+
+  .loginboxcontainer {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .login-as-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2.5rem;
+    min-height: auto;
+    margin-top: 40px;
+  }
+
+  .hero-Left img {
+    max-width: 280px;
+  }
+
+  .loginboxcontainer {
+    width: 90%;
+    max-width: 420px;
+    margin-bottom: 20px;
+  }
+}

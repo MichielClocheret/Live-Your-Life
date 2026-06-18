@@ -1,0 +1,29 @@
+.button{
+    width: fit-content;
+    background-color: #FEC700;
+    border: 2px solid #101828;
+    padding: 10px 16px 10px 16px;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+.button.big{
+    width: fit-content;
+    background-color: #FEC700;
+    border: solid 2px #101828;
+    padding: 18px 121px 18px 121px;
+    border-radius: 12px;
+    font-weight: 500;
+    margin-bottom: 23px;
+}
+
+.button.full {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #d7a902;
+    cursor: pointer;
+}

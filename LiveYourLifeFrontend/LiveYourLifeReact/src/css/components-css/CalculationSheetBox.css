@@ -1,0 +1,142 @@
+/* Container */
+.csBoxContainer.g2Wide,
+.csBoxContainer.g2Short,
+.csBoxContainer.g3Wide,
+.csBoxContainer.g3Short,
+.csBoxContainer.yellowWide,
+.csBoxContainer.yellowShort{
+  display: flex;
+  align-items: stretch;
+  box-sizing: border-box;
+  border-radius: 11px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.csBoxContainer.g2Wide,
+.csBoxContainer.g3Wide,
+.csBoxContainer.yellowWide{
+  width: 100%;
+}
+
+.csBoxContainer.g2Short,
+.csBoxContainer.g3Short,
+.csBoxContainer.yellowShort{
+  width: 42%;
+  margin: 0 5%;
+}
+
+.csBoxContainer.yellowWide,
+.csBoxContainer.yellowShort{
+  min-height: 68px;
+}
+
+/* Left colors */
+.csBoxContainer.g2Wide .csBox-option,
+.csBoxContainer.g2Short .csBox-option{ background-color: #DE7458; }
+
+.csBoxContainer.g3Wide .csBox-option,
+.csBoxContainer.g3Short .csBox-option{ background-color: #79B9B0; }
+
+.csBoxContainer.yellowWide .csBox-option,
+.csBoxContainer.yellowShort .csBox-option{ background-color: #FEC700; }
+
+/* Left option block: vaste breedte, lange tekst wrapt */
+.csBox-option{
+  flex: 0 0 200px;        /* <- dit is die “zelfde breedte” zoals je voorbeeld */
+  max-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 12px;
+  box-sizing: border-box;
+}
+
+.csBox-option img{
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.csOptionText{
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  line-height: 1.05;
+  white-space: normal;     /* OTHER LIVING EXPENSES kan op 2 regels */
+}
+
+/* Right backgrounds */
+.csBoxContainer.g2Wide .csBox-text,
+.csBoxContainer.g2Short .csBox-text{ background-color: #F5E3D8; }
+
+.csBoxContainer.g3Wide .csBox-text,
+.csBoxContainer.g3Short .csBox-text{ background-color: #DCEAE8; }
+
+.csBoxContainer.yellowWide .csBox-text,
+.csBoxContainer.yellowShort .csBox-text{ background-color: #F9EED4; }
+
+/* Right: alles op 1 lijn per paar, wrap naar volgende lijn als het te veel is */
+.csBox-text{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  flex-wrap: wrap; /* transport/insurances kan netjes doorlopen */
+}
+
+/* Pair = label + inputGroup inline */
+.csPair{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Label licht grijs zoals voorbeeld */
+.csLabel{
+  color: rgba(0,0,0,0.55);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Input blokje */
+.inputGroup{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.10);
+}
+
+.operator{
+  width: 14px;
+  text-align: center;
+  font-weight: 900;
+  color: rgba(0,0,0,0.75);
+}
+
+/* Echte input: licht grijze tekst */
+.input{
+  border: none;
+  outline: none;
+  background: transparent;
+  width: auto;
+  min-width: 3ch;
+  field-sizing: content;
+  font-weight: 800;
+  color: rgba(0,0,0,0.45);
+}
+
+.input[readonly]{
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+

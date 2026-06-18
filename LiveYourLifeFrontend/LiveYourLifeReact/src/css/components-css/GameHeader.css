@@ -1,0 +1,48 @@
+
+.game-header {
+  margin-bottom: 20px;              
+  padding: 20px 0;                    
+  background-color: #FFFFFF;          
+  border-bottom: solid 4px #101828;  
+  position: relative;
+  z-index: 10;
+}
+
+.game-header-section {
+  display: flex;
+  margin-left: 5%;
+  margin-right: 5%;
+  align-items: center;
+}
+
+/* Logo links */
+.game-header-logo {
+  margin-right: auto;  /* duwt de knop naar rechts */
+}
+
+.game-header-logo img {
+  max-width: 210px;    /* zelfde als originele navbar */
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Knop rechts */
+.game-header-buttons {
+  display: flex;
+  margin-left: auto;
+  gap: 17px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .game-header-logo img {
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .game-header-logo img {
+    max-width: 150px;
+  }
+}

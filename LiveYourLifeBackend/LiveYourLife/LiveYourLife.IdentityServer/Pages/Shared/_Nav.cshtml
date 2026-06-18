@@ -1,0 +1,56 @@
+@using Duende.IdentityServer.Extensions
+@{
+    #nullable enable
+    string? name = null;
+    if (!true.Equals(ViewData["signed-out"]))
+    {
+        name = Context.User?.GetDisplayName();
+    }
+}
+
+<div class="lyl-navbar">
+    <div class="lyl-navbar-section">
+        <div class="lyl-navbar-logo">
+            <a href="http://localhost:5173">
+                <img src="~/logo-lifeyourlife.png" alt="Live Your Life Logo" />
+            </a>
+        </div>
+
+        <div class="lyl-navbar-links">
+            <a href="http://localhost:5173">Home</a>
+            <a href="http://localhost:5173/Manual">Manual</a>
+            <a href="http://localhost:5173/joingamecode">Join Game</a>
+            <a href="http://localhost:5173/Contact">Contact</a>
+        </div>
+
+        <div class="lyl-navbar-buttons">
+            @if (!string.IsNullOrWhiteSpace(name))
+            {
+                <span class="lyl-navbar-username">@name</span>
+                <a asp-page="/Account/Logout/Index" class="lyl-nav-btn">Logout</a>
+            }
+            else
+            {
+                <a href="http://localhost:5173/CreateAccountPage" class="lyl-nav-btn">Get Started</a>
+            }
+        </div>
+
+        <div class="lyl-hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</div>
+
+<div class="lyl-mobile-overlay" id="mobileMenu">
+    <div class="lyl-close-overlay" id="closeMenu">&times;</div>
+    <div class="lyl-mobile-items">
+        <a href="http://localhost:5173">Home</a>
+        <a href="http://localhost:5173/Manual">Manual</a>
+        <a href="http://localhost:5173/joingamecode">Join Game</a>
+        <a href="http://localhost:5173/Contact">Contact</a>
+        <div class="lyl-mobile-divider"></div>
+        <a href="http://localhost:5173/CreateAccountPage" class="lyl-nav-btn lyl-nav-btn-full">Get Started</a>
+    </div>
+</div>

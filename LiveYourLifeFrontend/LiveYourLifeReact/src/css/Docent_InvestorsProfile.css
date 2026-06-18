@@ -1,0 +1,604 @@
+body{
+    /*Add backgr color*/
+}
+
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.dashboard .navbar {
+  margin-bottom: 0;
+}
+
+.dashboard--player-detail {
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+.dashboard--player-detail .navbar {
+  margin-bottom: 0;
+  background: #ffffff;
+}
+
+.playerDetailBackground {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: 28px;
+}
+
+.teamOverviewBackground {
+  flex: 1;
+  padding: 28px 0 48px;
+}
+
+.teamOverviewActions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 36px 16px;
+  max-width: 1520px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.downloadPdfBtn {
+  background: #101828;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.downloadPdfBtn:hover:not(:disabled) {
+  background: #2d3a52;
+}
+
+.downloadPdfBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.teamPlayersBackground {
+  flex: 1;
+  padding: 28px 0 40px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #8b4513;
+}
+
+.summary {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.teamsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 24px;
+  padding: 28px 36px 36px;
+  max-width: 1520px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.teamCard {
+  background: white;
+  border-radius: 24px;
+  padding: 34px 38px 36px;
+  border: 4px solid #101828;
+  box-shadow: none;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.teamCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(16, 24, 40, 0.12);
+}
+
+.teamDetail {
+  padding: 18px 36px 36px;
+  max-width: 1360px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.teamDetailBack {
+  background: none;
+  border: none;
+  color: #18233a;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 0 18px 2px;
+  display: block;
+}
+
+.teamDetailBack:hover {
+  color: #101828;
+}
+
+.teamDetailTitle {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0f1a33;
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.teamDetailTitleTeam {
+  font-weight: 800;
+}
+
+.teamDetailPlayers {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.teamDetailPlayer {
+  padding: 14px 18px;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 17px;
+  font-weight: 500;
+  color: #222;
+}
+
+.teamDetailPlayer:last-child {
+  border-bottom: none;
+}
+
+.playersGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 24px;
+  padding: 8px 0 0;
+}
+
+.playerCard {
+  border-radius: 28px;
+  padding: 40px 34px 34px;
+  border: 4px solid #101828;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.playerCardName {
+  font-size: 34px;
+  font-weight: 800;
+  color: #0f1a33;
+  margin-bottom: 20px;
+  line-height: 1.05;
+}
+
+.playerCardInfo {
+  font-size: 18px;
+  color: #0f1a33;
+  margin-bottom: 8px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .playersGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Player detail screen ── */
+.playerDetail {
+  width: 100%;
+  max-width: 1540px;
+  margin: 0 auto;
+  padding: 0 28px 0;
+}
+
+.dashboard--player-detail .playerDetail {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.playerDetailHeading {
+  font-size: 38px;
+  font-weight: 700;
+  text-align: center;
+  color: #0f1a33;
+  margin-bottom: 28px;
+  line-height: 1.1;
+}
+
+.playerDetailHeadingTeam {
+  font-weight: 800;
+}
+
+.playerDetailCard {
+  background: #ffffff;
+  border: 5px solid #101828;
+  border-radius: 44px 44px 0 0;
+  overflow: hidden;
+  box-shadow: 0 18px 38px rgba(16, 24, 40, 0.12);
+  transform: translateY(4px);
+}
+
+.playerDetailHeader {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  min-height: 112px;
+  padding: 24px 104px 22px 40px;
+  border-bottom: 4px solid #101828;
+}
+
+.playerDetailIdentity {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.playerDetailName {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #0f1a33;
+  line-height: 1;
+}
+
+.playerDetailPersona {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f1a33;
+}
+
+.playerDetailClose {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  background: white;
+  font-size: 30px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f5b700;
+  box-shadow: 0 2px 0 rgba(16, 24, 40, 0.04);
+}
+
+.playerDetailClose:hover {
+  background: #f0f0f0;
+}
+
+.phaseColumns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  background-color: #FFFFFF;
+  padding: 18px 18px 14px;
+  margin-bottom: 20px;
+}
+
+.phaseColumn {
+  background: #eeeeef;
+  border-radius: 18px;
+  padding: 18px 22px 16px;
+  min-height: 640px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard--player-detail .phaseColumn {
+  min-height: 0;
+}
+
+.phaseColumnTitle {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1c2437;
+  margin-bottom: 16px;
+  text-align: center;
+  background-color: #FEC700;
+  padding: 10px;
+  border-radius: 10px;
+
+}
+
+#totaal3, #eindbudget, #resterendBudget{
+  text-align: center;
+}
+
+.phaseItem {
+  font-size: 17px;
+  color: #1c2437;
+  margin: 0 0 12px;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.phaseItemLabel {
+  font-size: 23px;
+  font-weight: 800;
+  color: #1c2437;
+  margin: 14px 0 8px;
+  text-align: left;
+}
+
+.phaseBold {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.phaseList {
+  list-style: disc;
+  padding-left: 28px;
+  margin: 0;
+}
+
+.phaseList li {
+  font-size: 17px;
+  color: #1c2437;
+  padding: 2px 0;
+  line-height: 1.45;
+}
+
+.phaseLead {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.phaseInlineMetrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 26px;
+  align-items: baseline;
+}
+
+.phaseInlineMetrics strong {
+  margin-right: 6px;
+}
+
+.phaseBudget {
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .dashboard--player-detail {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .teamOverviewBackground {
+    padding: 24px 0 28px;
+  }
+
+  .teamPlayersBackground {
+    padding: 20px 0 28px;
+  }
+
+  .teamsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 16px;
+  }
+
+  .teamCard {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .teamHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .teamTitle {
+    font-size: 24px;
+  }
+
+  .status {
+    min-width: 0;
+  }
+
+  .members li {
+    font-size: 17px;
+  }
+
+  .teamDetail {
+    padding: 16px;
+  }
+
+  .teamDetailTitle {
+    font-size: 30px;
+    margin-bottom: 24px;
+  }
+
+  .playersGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .playerCard {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .playerCardName {
+    font-size: 28px;
+    margin-bottom: 14px;
+  }
+
+  .playerCardInfo {
+    font-size: 16px;
+  }
+
+  .phaseColumns {
+    grid-template-columns: 1fr;
+  }
+
+  .playerDetail {
+    padding: 0 16px 24px;
+  }
+
+  .playerDetailHeading {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+
+  .playerDetailHeader {
+    min-height: auto;
+    padding: 18px 76px 18px 20px;
+  }
+
+  .playerDetailName {
+    font-size: 30px;
+  }
+
+  .playerDetailPersona {
+    font-size: 16px;
+  }
+
+  .playerDetailClose {
+    top: 14px;
+    right: 14px;
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+
+  .phaseColumns {
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .phaseColumn {
+    min-height: auto;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .teamsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .playersGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.teamHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.teamTitle {
+  font-size: 30px;
+  font-weight: 800;
+  color: #18233a;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+.status {
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  min-width: 170px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.completed {
+  background-color: #28a745;
+}
+
+.notCompleted {
+  background-color: #dc3545;
+}
+
+.members {
+  font-size: 18px;
+  color: #18233a;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.members ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.members li {
+  padding: 0;
+  color: #18233a;
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.members li:not(:last-child)::after {
+  content: ", ";
+}
+
+.loadingContainer,
+.errorContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.loadingContainer {
+  color: #8b4513;
+}
+
+.errorContainer {
+  color: #d8000c;
+}
+
+.noTeams {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+
+@media (max-width: 900px) {
+  .teamsGrid {
+    grid-template-columns: 1fr;
+  }
+}

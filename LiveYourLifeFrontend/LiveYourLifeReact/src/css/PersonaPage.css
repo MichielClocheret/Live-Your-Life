@@ -1,0 +1,14 @@
+.persona-page h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.persona-page p {
+    text-align: center;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+}

@@ -1,0 +1,30 @@
+.code-cotainer{
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  margin-bottom: 20px;
+}
+.JoinGame-Input{
+  width: 100%;
+  padding: 10px;
+  border-radius: 15px;
+  border: 2px solid #000000;
+  font-size: 16px;
+  box-sizing: border-box; 
+  text-align: center;
+}
+.GameCode-Paragraaf{
+    text-align: left;
+    font-size: small;
+    padding: 5px;
+}
+
+.password-container{
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+}

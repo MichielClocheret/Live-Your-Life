@@ -1,0 +1,9 @@
+#adminbutton{
+    width: fit-content;
+    background-color: #FEC700;
+    border: solid 2px #101828;
+    padding: 18px 121px 18px 121px;
+    border-radius: 12px;
+    font-weight: 500;
+    margin-bottom: 23px;
+}

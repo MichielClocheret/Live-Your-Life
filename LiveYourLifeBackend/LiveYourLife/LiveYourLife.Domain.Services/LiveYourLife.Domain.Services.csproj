@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+  
+    <ProjectReference Include="..\LiveYourLife.Api.Contracts\LiveYourLife.Api.Contracts.csproj" />
+  
+    <ProjectReference Include="..\LiveYourLife.Domain.Model\LiveYourLife.Domain.Model.csproj" />
+    <ProjectReference Include="..\LiveYourLife.Persistence\LiveYourLife.Persistence.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.2.0" />
+  </ItemGroup>
+
+</Project>

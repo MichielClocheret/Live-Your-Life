@@ -1,0 +1,11 @@
+
+#startgame{
+    background-color: black;
+    color: white ;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 2px solid black;     
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
